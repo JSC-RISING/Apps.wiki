@@ -16,7 +16,7 @@ GPS Me App stores all data locally on the user's device. No data is transferred 
 
 GPS Me App may utilize third-party services, such as mapping services, which may collect and process data in accordance with their respective privacy policies. Users are encouraged to review the privacy policies of these third-party services. Children's Privacy:
 
-GPS Me App does not knowingly collect any personal information from children under the age of 13. If you believe that we may have collected personal information from a child under 13, please contact us immediately at [flurryin8bits@gmail.com](mailto:flurryin8bits@gmail.com) and we will promptly take appropriate measures to remove such information from our records. Changes to this Privacy Policy:
+GPS Me App does not knowingly collect any personal information from children under the age of 13. If you believe that we may have collected personal information from a child under 13, please contact us immediately at [TwoMoonsApps@gmail.com](mailto:TwoMoonsApps@gmail.com) and we will promptly take appropriate measures to remove such information from our records. Changes to this Privacy Policy:
 
 GPS Me App has the discretion to update this Privacy Policy at any time. Users are advised to check this Privacy Policy periodically for any changes. You acknowledge and agree that it is your responsibility to review this Privacy Policy periodically and become aware of modifications. Your Acceptance of these Terms:
 
