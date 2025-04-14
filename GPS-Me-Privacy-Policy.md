@@ -1,6 +1,6 @@
 # Privacy Policy for GPS Me App on Google Play Store
 
-Effective Date: 08/04/2024
+Effective Date: 14/04/2025
 
 This Privacy Policy governs the manner in which GPS Me App collects, uses, maintains, and discloses information collected from users ("User") of the GPS Me mobile application ("App"). This Privacy Policy applies to the App and all products and services offered by GPS Me.
 
