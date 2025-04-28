@@ -1,7 +1,3 @@
-Looking at your current privacy policy, I'll update it to address the specific issues Google Play mentioned in their rejection notice. The main problems were with your disclosure of location data collection (especially background location) and ensuring the policy is comprehensive enough.
-
-Here's an updated version:
-
 # Privacy Policy for GPS Me: Location Tracking
 
 Effective Date: 28/04/2025
